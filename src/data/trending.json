@@ -1,67 +1,112 @@
 {
-  "fetchedAt": "2026-12-03T21:57:44.270Z",
+  "fetchedAt": "2026-12-04T11:24:44.986Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
     {
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 34349,
-      "forks": 3361,
-      "starsToday": 1418,
-      "ai": {
-        "shortSummary": "[mock] A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated ",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1418 stars 増。"
-      }
-    },
-    {
-      "fullName": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 332213,
-      "forks": 29720,
-      "starsToday": 906,
+      "stars": 338909,
+      "forks": 28603,
+      "starsToday": 743,
       "ai": {
-        "shortSummary": "[mock] An agentic skills framework & software development methodology that works.",
+        "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 906 stars 増。"
+        "whyTrending": "[mock] 直近で 743 stars 増。"
       }
     },
     {
-      "fullName": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 70488,
-      "forks": 6612,
-      "starsToday": 588,
+      "fullName": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 90862,
+      "forks": 39474,
+      "starsToday": 47,
       "ai": {
-        "shortSummary": "[mock] \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 588 stars 増。"
+        "shortSummary": "[mock] Bitcoin Core integration/staging tree",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 47 stars 増。"
       }
     },
     {
-      "fullName": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 16692,
+      "forks": 1143,
+      "starsToday": 222,
+      "ai": {
+        "shortSummary": "[mock] The Open Standard for Generative UI",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 222 stars 増。"
+      }
+    },
+    {
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 75260,
-      "forks": 9971,
-      "starsToday": 512,
+      "stars": 20169,
+      "forks": 2899,
+      "starsToday": 291,
       "ai": {
-        "shortSummary": "[mock] 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "shortSummary": "[mock] andrewyng/openworker (no description)",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 512 stars 増。"
+        "whyTrending": "[mock] 直近で 291 stars 増。"
+      }
+    },
+    {
+      "fullName": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": null,
+      "languageColor": null,
+      "stars": 21191,
+      "forks": 1708,
+      "starsToday": 58,
+      "ai": {
+        "shortSummary": "[mock] 🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 58 stars 増。"
+      }
+    },
+    {
+      "fullName": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "stars": 2869,
+      "forks": 306,
+      "starsToday": 134,
+      "ai": {
+        "shortSummary": "[mock] A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 134 stars 増。"
+      }
+    },
+    {
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 31080,
+      "forks": 2517,
+      "starsToday": 102,
+      "ai": {
+        "shortSummary": "[mock] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 102 stars 増。"
       }
     },
     {
@@ -70,178 +115,43 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 21351,
-      "forks": 2532,
-      "starsToday": 287,
+      "stars": 21509,
+      "forks": 2581,
+      "starsToday": 290,
       "ai": {
         "shortSummary": "[mock] Cursor plugin specification and official plugins",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 287 stars 増。"
+        "whyTrending": "[mock] 直近で 290 stars 増。"
       }
     },
     {
-      "fullName": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 216188,
-      "forks": 11532,
-      "starsToday": 969,
+      "stars": 60438,
+      "forks": 4859,
+      "starsToday": 156,
       "ai": {
-        "shortSummary": "[mock] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
+        "shortSummary": "[mock] Chrome DevTools for coding agents",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 969 stars 増。"
+        "whyTrending": "[mock] 直近で 156 stars 増。"
       }
     },
     {
-      "fullName": "nginx/nginx",
-      "url": "https://github.com/nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 34347,
-      "forks": 8696,
-      "starsToday": 119,
-      "ai": {
-        "shortSummary": "[mock] The official NGINX Open Source repository.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 119 stars 増。"
-      }
-    },
-    {
-      "fullName": "openvinotoolkit/openvino",
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 13732,
-      "forks": 4051,
-      "starsToday": 128,
-      "ai": {
-        "shortSummary": "[mock] OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 128 stars 増。"
-      }
-    },
-    {
-      "fullName": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 78526,
-      "forks": 5460,
-      "starsToday": 761,
-      "ai": {
-        "shortSummary": "[mock] Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 761 stars 増。"
-      }
-    },
-    {
-      "fullName": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 80186,
-      "forks": 7380,
-      "starsToday": 687,
-      "ai": {
-        "shortSummary": "[mock] The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 687 stars 増。"
-      }
-    },
-    {
-      "fullName": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "fullName": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 16085,
-      "forks": 1843,
-      "starsToday": 493,
+      "stars": 124712,
+      "forks": 23847,
+      "starsToday": 212,
       "ai": {
-        "shortSummary": "[mock] A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility ",
+        "shortSummary": "[mock] TradingAgents: Towards Agentic Finance Research",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 493 stars 増。"
-      }
-    },
-    {
-      "fullName": "mjmirza/app-store-compliance",
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 10926,
-      "forks": 889,
-      "starsToday": 399,
-      "ai": {
-        "shortSummary": "[mock] Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, ",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 399 stars 増。"
-      }
-    },
-    {
-      "fullName": "Tracer-Cloud/opensre",
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "description": "The open-source agent for CI/CD reliability.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 17988,
-      "forks": 2418,
-      "starsToday": 366,
-      "ai": {
-        "shortSummary": "[mock] The open-source agent for CI/CD reliability.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 366 stars 増。"
-      }
-    },
-    {
-      "fullName": "toeverything/AFFiNE",
-      "url": "https://github.com/toeverything/AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 82106,
-      "forks": 6167,
-      "starsToday": 448,
-      "ai": {
-        "shortSummary": "[mock] There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating ",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 448 stars 増。"
-      }
-    },
-    {
-      "fullName": "XiaoYouChR/Ghost-Downloader-3",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 24219,
-      "forks": 1713,
-      "starsToday": 834,
-      "ai": {
-        "shortSummary": "[mock] The only downloader you need. 下载器的集大成者。",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 834 stars 増。"
-      }
-    },
-    {
-      "fullName": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 21538,
-      "forks": 2987,
-      "starsToday": 702,
-      "ai": {
-        "shortSummary": "[mock] AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 702 stars 増。"
+        "whyTrending": "[mock] 直近で 212 stars 増。"
       }
     }
   ]
