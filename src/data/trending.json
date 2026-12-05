@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T11:24:44.986Z",
+  "fetchedAt": "2026-12-05T04:02:16.019Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
@@ -10,13 +10,13 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 338909,
-      "forks": 28603,
-      "starsToday": 743,
+      "stars": 339665,
+      "forks": 28725,
+      "starsToday": 694,
       "ai": {
         "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 743 stars 増。"
+        "whyTrending": "[mock] 直近で 694 stars 増。"
       }
     },
     {
@@ -25,13 +25,13 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 90862,
-      "forks": 39474,
-      "starsToday": 47,
+      "stars": 91074,
+      "forks": 39542,
+      "starsToday": 49,
       "ai": {
         "shortSummary": "[mock] Bitcoin Core integration/staging tree",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 47 stars 増。"
+        "whyTrending": "[mock] 直近で 49 stars 増。"
       }
     },
     {
@@ -40,13 +40,13 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 16692,
-      "forks": 1143,
-      "starsToday": 222,
+      "stars": 17320,
+      "forks": 1208,
+      "starsToday": 231,
       "ai": {
         "shortSummary": "[mock] The Open Standard for Generative UI",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 222 stars 増。"
+        "whyTrending": "[mock] 直近で 231 stars 増。"
       }
     },
     {
@@ -55,13 +55,13 @@
       "description": null,
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 20169,
-      "forks": 2899,
-      "starsToday": 291,
+      "stars": 20477,
+      "forks": 2963,
+      "starsToday": 297,
       "ai": {
         "shortSummary": "[mock] andrewyng/openworker (no description)",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 291 stars 増。"
+        "whyTrending": "[mock] 直近で 297 stars 増。"
       }
     },
     {
@@ -70,13 +70,13 @@
       "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "language": null,
       "languageColor": null,
-      "stars": 21191,
-      "forks": 1708,
-      "starsToday": 58,
+      "stars": 21338,
+      "forks": 1746,
+      "starsToday": 59,
       "ai": {
         "shortSummary": "[mock] 🎓 Um caminho para a educação autodidata em Ciência da Computação!",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 58 stars 増。"
+        "whyTrending": "[mock] 直近で 59 stars 増。"
       }
     },
     {
@@ -85,13 +85,28 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": 2869,
-      "forks": 306,
-      "starsToday": 134,
+      "stars": 3129,
+      "forks": 368,
+      "starsToday": 135,
       "ai": {
         "shortSummary": "[mock] A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 134 stars 増。"
+        "whyTrending": "[mock] 直近で 135 stars 増。"
+      }
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 7250,
+      "forks": 1465,
+      "starsToday": 28,
+      "ai": {
+        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 28 stars 増。"
       }
     },
     {
@@ -100,13 +115,13 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 31080,
-      "forks": 2517,
-      "starsToday": 102,
+      "stars": 31436,
+      "forks": 2581,
+      "starsToday": 66,
       "ai": {
         "shortSummary": "[mock] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 102 stars 増。"
+        "whyTrending": "[mock] 直近で 66 stars 増。"
       }
     },
     {
@@ -115,13 +130,13 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 21509,
-      "forks": 2581,
-      "starsToday": 290,
+      "stars": 21693,
+      "forks": 2639,
+      "starsToday": 279,
       "ai": {
         "shortSummary": "[mock] Cursor plugin specification and official plugins",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 290 stars 増。"
+        "whyTrending": "[mock] 直近で 279 stars 増。"
       }
     },
     {
@@ -130,13 +145,13 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 60438,
-      "forks": 4859,
-      "starsToday": 156,
+      "stars": 60657,
+      "forks": 4919,
+      "starsToday": 158,
       "ai": {
         "shortSummary": "[mock] Chrome DevTools for coding agents",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 156 stars 増。"
+        "whyTrending": "[mock] 直近で 158 stars 増。"
       }
     },
     {
@@ -145,13 +160,13 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 124712,
-      "forks": 23847,
-      "starsToday": 212,
+      "stars": 125208,
+      "forks": 23938,
+      "starsToday": 215,
       "ai": {
         "shortSummary": "[mock] TradingAgents: Towards Agentic Finance Research",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 212 stars 増。"
+        "whyTrending": "[mock] 直近で 215 stars 増。"
       }
     }
   ]
