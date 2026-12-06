@@ -1,22 +1,67 @@
 {
-  "fetchedAt": "2026-12-05T04:02:16.019Z",
+  "fetchedAt": "2026-12-06T03:40:15.928Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
+    {
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 32035,
+      "forks": 2727,
+      "starsToday": 499,
+      "ai": {
+        "shortSummary": "[mock] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 499 stars 増。"
+      }
+    },
+    {
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 24517,
+      "forks": 2358,
+      "starsToday": 81,
+      "ai": {
+        "shortSummary": "[mock] LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 81 stars 増。"
+      }
+    },
+    {
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 81271,
+      "forks": 7680,
+      "starsToday": 181,
+      "ai": {
+        "shortSummary": "[mock] Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 181 stars 増。"
+      }
+    },
     {
       "fullName": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 339665,
-      "forks": 28725,
-      "starsToday": 694,
+      "stars": 340594,
+      "forks": 28903,
+      "starsToday": 1125,
       "ai": {
         "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 694 stars 増。"
+        "whyTrending": "[mock] 直近で 1125 stars 増。"
       }
     },
     {
@@ -25,103 +70,43 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 91074,
-      "forks": 39542,
-      "starsToday": 49,
+      "stars": 91334,
+      "forks": 39664,
+      "starsToday": 307,
       "ai": {
         "shortSummary": "[mock] Bitcoin Core integration/staging tree",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 49 stars 増。"
+        "whyTrending": "[mock] 直近で 307 stars 増。"
       }
     },
     {
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 17320,
-      "forks": 1208,
-      "starsToday": 231,
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 52121,
+      "forks": 6043,
+      "starsToday": 804,
       "ai": {
-        "shortSummary": "[mock] The Open Standard for Generative UI",
+        "shortSummary": "[mock] Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 231 stars 増。"
+        "whyTrending": "[mock] 直近で 804 stars 増。"
       }
     },
     {
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 20477,
-      "forks": 2963,
-      "starsToday": 297,
+      "fullName": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 137684,
+      "forks": 26683,
+      "starsToday": 173,
       "ai": {
-        "shortSummary": "[mock] andrewyng/openworker (no description)",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 297 stars 増。"
-      }
-    },
-    {
-      "fullName": "Universidade-Livre/ciencia-da-computacao",
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "language": null,
-      "languageColor": null,
-      "stars": 21338,
-      "forks": 1746,
-      "starsToday": 59,
-      "ai": {
-        "shortSummary": "[mock] 🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        "shortSummary": "[mock] LLM inference in C/C++",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 59 stars 増。"
-      }
-    },
-    {
-      "fullName": "ravindu644/Droidspaces-OSS",
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "languageColor": "#A97BFF",
-      "stars": 3129,
-      "forks": 368,
-      "starsToday": 135,
-      "ai": {
-        "shortSummary": "[mock] A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 135 stars 増。"
-      }
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 7250,
-      "forks": 1465,
-      "starsToday": 28,
-      "ai": {
-        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 28 stars 増。"
-      }
-    },
-    {
-      "fullName": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 31436,
-      "forks": 2581,
-      "starsToday": 66,
-      "ai": {
-        "shortSummary": "[mock] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 66 stars 増。"
+        "whyTrending": "[mock] 直近で 173 stars 増。"
       }
     },
     {
@@ -130,13 +115,58 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 21693,
-      "forks": 2639,
-      "starsToday": 279,
+      "stars": 21935,
+      "forks": 2764,
+      "starsToday": 274,
       "ai": {
         "shortSummary": "[mock] Cursor plugin specification and official plugins",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 279 stars 増。"
+        "whyTrending": "[mock] 直近で 274 stars 増。"
+      }
+    },
+    {
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 18348,
+      "forks": 1344,
+      "starsToday": 964,
+      "ai": {
+        "shortSummary": "[mock] The Open Standard for Generative UI",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 964 stars 増。"
+      }
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 77386,
+      "forks": 12101,
+      "starsToday": 397,
+      "ai": {
+        "shortSummary": "[mock] Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, ",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 397 stars 増。"
+      }
+    },
+    {
+      "fullName": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 2419,
+      "forks": 308,
+      "starsToday": 14,
+      "ai": {
+        "shortSummary": "[mock] A guide on how to use the Figma MCP server",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 14 stars 増。"
       }
     },
     {
@@ -145,28 +175,43 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 60657,
-      "forks": 4919,
-      "starsToday": 158,
+      "stars": 61037,
+      "forks": 5046,
+      "starsToday": 345,
       "ai": {
         "shortSummary": "[mock] Chrome DevTools for coding agents",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 158 stars 増。"
+        "whyTrending": "[mock] 直近で 345 stars 増。"
       }
     },
     {
-      "fullName": "TauricResearch/TradingAgents",
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "languageColor": null,
+      "stars": 134956,
+      "forks": 14838,
+      "starsToday": 1600,
+      "ai": {
+        "shortSummary": "[mock] A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 1600 stars 増。"
+      }
+    },
+    {
+      "fullName": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 125208,
-      "forks": 23938,
-      "starsToday": 215,
+      "stars": 3297,
+      "forks": 7360,
+      "starsToday": 167,
       "ai": {
-        "shortSummary": "[mock] TradingAgents: Towards Agentic Finance Research",
+        "shortSummary": "[mock] Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, h",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 215 stars 増。"
+        "whyTrending": "[mock] 直近で 167 stars 増。"
       }
     }
   ]
