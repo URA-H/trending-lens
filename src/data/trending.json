@@ -1,22 +1,37 @@
 {
-  "fetchedAt": "2026-12-07T03:58:28.032Z",
+  "fetchedAt": "2026-12-08T07:59:37.565Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
+    {
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 9333,
+      "forks": 877,
+      "starsToday": 1293,
+      "ai": {
+        "shortSummary": "[mock] Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 1293 stars 増。"
+      }
+    },
     {
       "fullName": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 54381,
-      "forks": 6260,
-      "starsToday": 1170,
+      "stars": 56876,
+      "forks": 6589,
+      "starsToday": 2852,
       "ai": {
         "shortSummary": "[mock] Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1170 stars 増。"
+        "whyTrending": "[mock] 直近で 2852 stars 増。"
       }
     },
     {
@@ -25,118 +40,13 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 91782,
-      "forks": 39729,
-      "starsToday": 276,
+      "stars": 92147,
+      "forks": 39887,
+      "starsToday": 573,
       "ai": {
         "shortSummary": "[mock] Bitcoin Core integration/staging tree",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 276 stars 増。"
-      }
-    },
-    {
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 21500,
-      "forks": 3158,
-      "starsToday": 427,
-      "ai": {
-        "shortSummary": "[mock] andrewyng/openworker (no description)",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 427 stars 増。"
-      }
-    },
-    {
-      "fullName": "jundot/omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 24806,
-      "forks": 2440,
-      "starsToday": 306,
-      "ai": {
-        "shortSummary": "[mock] LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 306 stars 増。"
-      }
-    },
-    {
-      "fullName": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 3521,
-      "forks": 643,
-      "starsToday": 304,
-      "ai": {
-        "shortSummary": "[mock] Local inference engine optimized for NVIDIA Blackwell",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 304 stars 増。"
-      }
-    },
-    {
-      "fullName": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 32665,
-      "forks": 2811,
-      "starsToday": 702,
-      "ai": {
-        "shortSummary": "[mock] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 702 stars 増。"
-      }
-    },
-    {
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 61413,
-      "forks": 5108,
-      "starsToday": 405,
-      "ai": {
-        "shortSummary": "[mock] Chrome DevTools for coding agents",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 405 stars 増。"
-      }
-    },
-    {
-      "fullName": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 7496,
-      "forks": 662,
-      "starsToday": 2723,
-      "ai": {
-        "shortSummary": "[mock] Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 2723 stars 増。"
-      }
-    },
-    {
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 81740,
-      "forks": 7747,
-      "starsToday": 476,
-      "ai": {
-        "shortSummary": "[mock] Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 476 stars 増。"
+        "whyTrending": "[mock] 直近で 573 stars 増。"
       }
     },
     {
@@ -145,28 +55,178 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 19506,
-      "forks": 1450,
-      "starsToday": 1056,
+      "stars": 20995,
+      "forks": 1646,
+      "starsToday": 1306,
       "ai": {
         "shortSummary": "[mock] The Open Standard for Generative UI",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1056 stars 増。"
+        "whyTrending": "[mock] 直近で 1306 stars 増。"
       }
     },
     {
-      "fullName": "ArnasDon/wacrm",
-      "url": "https://github.com/ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 3637,
-      "forks": 7490,
-      "starsToday": 357,
+      "stars": 33218,
+      "forks": 2946,
+      "starsToday": 582,
       "ai": {
-        "shortSummary": "[mock] Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, h",
+        "shortSummary": "[mock] Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 357 stars 増。"
+        "whyTrending": "[mock] 直近で 582 stars 増。"
+      }
+    },
+    {
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 4253,
+      "forks": 822,
+      "starsToday": 523,
+      "ai": {
+        "shortSummary": "[mock] Local inference engine optimized for NVIDIA Blackwell",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 523 stars 増。"
+      }
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 12196,
+      "forks": 1005,
+      "starsToday": 1026,
+      "ai": {
+        "shortSummary": "[mock] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon,",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 1026 stars 増。"
+      }
+    },
+    {
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 82272,
+      "forks": 7903,
+      "starsToday": 483,
+      "ai": {
+        "shortSummary": "[mock] Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 483 stars 増。"
+      }
+    },
+    {
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 25075,
+      "forks": 2579,
+      "starsToday": 305,
+      "ai": {
+        "shortSummary": "[mock] LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 305 stars 増。"
+      }
+    },
+    {
+      "fullName": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "language": null,
+      "languageColor": null,
+      "stars": 54764,
+      "forks": 5312,
+      "starsToday": 1780,
+      "ai": {
+        "shortSummary": "[mock] A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 1780 stars 増。"
+      }
+    },
+    {
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3314,
+      "forks": 297,
+      "starsToday": 270,
+      "ai": {
+        "shortSummary": "[mock] Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 270 stars 増。"
+      }
+    },
+    {
+      "fullName": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 32440,
+      "forks": 3239,
+      "starsToday": 124,
+      "ai": {
+        "shortSummary": "[mock] Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general b",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 124 stars 増。"
+      }
+    },
+    {
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 61908,
+      "forks": 5233,
+      "starsToday": 432,
+      "ai": {
+        "shortSummary": "[mock] Chrome DevTools for coding agents",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 432 stars 増。"
+      }
+    },
+    {
+      "fullName": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 198331,
+      "forks": 13904,
+      "starsToday": 219,
+      "ai": {
+        "shortSummary": "[mock] A curated list of awesome Go frameworks, libraries and software",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 219 stars 増。"
+      }
+    },
+    {
+      "fullName": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 105883,
+      "forks": 7322,
+      "starsToday": 712,
+      "ai": {
+        "shortSummary": "[mock] Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and P",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 712 stars 増。"
       }
     },
     {
@@ -175,13 +235,13 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 7931,
-      "forks": 1584,
-      "starsToday": 73,
+      "stars": 8774,
+      "forks": 1766,
+      "starsToday": 684,
       "ai": {
         "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 73 stars 増。"
+        "whyTrending": "[mock] 直近で 684 stars 増。"
       }
     }
   ]
