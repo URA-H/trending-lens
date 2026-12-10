@@ -1,157 +1,22 @@
 {
-  "fetchedAt": "2026-12-09T07:26:06.510Z",
+  "fetchedAt": "2026-12-10T11:00:18.414Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
     {
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 62434,
-      "forks": 5267,
-      "starsToday": 398,
-      "ai": {
-        "shortSummary": "[mock] Chrome DevTools for coding agents",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 398 stars 増。"
-      }
-    },
-    {
-      "fullName": "helm/helm",
-      "url": "https://github.com/helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30787,
-      "forks": 7994,
-      "starsToday": 23,
-      "ai": {
-        "shortSummary": "[mock] The Kubernetes Package Manager",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 23 stars 増。"
-      }
-    },
-    {
-      "fullName": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 10241,
-      "forks": 983,
-      "starsToday": 1709,
+      "stars": 21060,
+      "forks": 1984,
+      "starsToday": 265,
       "ai": {
-        "shortSummary": "[mock] Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing",
+        "shortSummary": "[mock] Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Tele",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1709 stars 増。"
-      }
-    },
-    {
-      "fullName": "ruvnet/ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 83534,
-      "forks": 9871,
-      "starsToday": 129,
-      "ai": {
-        "shortSummary": "[mock] 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 129 stars 増。"
-      }
-    },
-    {
-      "fullName": "prettier/prettier",
-      "url": "https://github.com/prettier/prettier",
-      "description": "Prettier is an opinionated code formatter.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 52767,
-      "forks": 5122,
-      "starsToday": 19,
-      "ai": {
-        "shortSummary": "[mock] Prettier is an opinionated code formatter.",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 19 stars 増。"
-      }
-    },
-    {
-      "fullName": "fluxcd/flux2",
-      "url": "https://github.com/fluxcd/flux2",
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 8760,
-      "forks": 868,
-      "starsToday": 13,
-      "ai": {
-        "shortSummary": "[mock] Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 13 stars 増。"
-      }
-    },
-    {
-      "fullName": "rohitg00/ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 82599,
-      "forks": 14912,
-      "starsToday": 219,
-      "ai": {
-        "shortSummary": "[mock] Learn AI Engineering! Learn it. Build it. Ship it for others.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 219 stars 増。"
-      }
-    },
-    {
-      "fullName": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 21776,
-      "forks": 1702,
-      "starsToday": 1187,
-      "ai": {
-        "shortSummary": "[mock] The Open Standard for Generative UI",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1187 stars 増。"
-      }
-    },
-    {
-      "fullName": "elastic/elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": 79159,
-      "forks": 26180,
-      "starsToday": 18,
-      "ai": {
-        "shortSummary": "[mock] Free and Open Source, Distributed, RESTful Search Engine",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 18 stars 増。"
-      }
-    },
-    {
-      "fullName": "nodejs/node",
-      "url": "https://github.com/nodejs/node",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 123782,
-      "forks": 38000,
-      "starsToday": 45,
-      "ai": {
-        "shortSummary": "[mock] Node.js JavaScript runtime ✨🐢🚀✨",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 45 stars 増。"
+        "whyTrending": "[mock] 直近で 265 stars 増。"
       }
     },
     {
@@ -160,163 +25,163 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13680,
-      "forks": 1155,
-      "starsToday": 1409,
+      "stars": 15636,
+      "forks": 1292,
+      "starsToday": 1598,
       "ai": {
         "shortSummary": "[mock] Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon,",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 1409 stars 増。"
+        "whyTrending": "[mock] 直近で 1598 stars 増。"
       }
     },
     {
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 9364,
-      "forks": 1848,
-      "starsToday": 714,
-      "ai": {
-        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 714 stars 増。"
-      }
-    },
-    {
-      "fullName": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 82623,
-      "forks": 7952,
-      "starsToday": 465,
-      "ai": {
-        "shortSummary": "[mock] Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 465 stars 増。"
-      }
-    },
-    {
-      "fullName": "rancher/rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26269,
-      "forks": 3277,
-      "starsToday": 14,
-      "ai": {
-        "shortSummary": "[mock] Complete container management platform",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 14 stars 増。"
-      }
-    },
-    {
-      "fullName": "goharbor/harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30114,
-      "forks": 5508,
-      "starsToday": 24,
-      "ai": {
-        "shortSummary": "[mock] Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-ba",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 24 stars 増。"
-      }
-    },
-    {
-      "fullName": "zeux/meshoptimizer",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 9370,
-      "forks": 827,
-      "starsToday": 27,
-      "ai": {
-        "shortSummary": "[mock] Mesh optimization library that makes meshes smaller and faster to render",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 27 stars 増。"
-      }
-    },
-    {
-      "fullName": "jesdga95/basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 4755,
-      "forks": 941,
-      "starsToday": 618,
-      "ai": {
-        "shortSummary": "[mock] Local inference engine optimized for NVIDIA Blackwell",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 618 stars 増。"
-      }
-    },
-    {
-      "fullName": "prometheus/prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 68467,
-      "forks": 11157,
-      "starsToday": 43,
-      "ai": {
-        "shortSummary": "[mock] The Prometheus monitoring system and time series database.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 43 stars 増。"
-      }
-    },
-    {
-      "fullName": "grafana/loki",
-      "url": "https://github.com/grafana/loki",
-      "description": "Like Prometheus, but for logs.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 29589,
-      "forks": 4270,
-      "starsToday": 29,
-      "ai": {
-        "shortSummary": "[mock] Like Prometheus, but for logs.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 29 stars 増。"
-      }
-    },
-    {
-      "fullName": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 32925,
-      "forks": 3304,
-      "starsToday": 575,
+      "stars": 35627,
+      "forks": 2448,
+      "starsToday": 114,
       "ai": {
-        "shortSummary": "[mock] Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general b",
+        "shortSummary": "[mock] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 575 stars 増。"
+        "whyTrending": "[mock] 直近で 114 stars 増。"
       }
     },
     {
-      "fullName": "andrewyng/openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": null,
+      "fullName": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 22318,
-      "forks": 3296,
-      "starsToday": 247,
+      "stars": 1226,
+      "forks": 422,
+      "starsToday": 4,
       "ai": {
-        "shortSummary": "[mock] andrewyng/openworker (no description)",
+        "shortSummary": "[mock] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 247 stars 増。"
+        "whyTrending": "[mock] 直近で 4 stars 増。"
+      }
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 269837,
+      "forks": 61617,
+      "starsToday": 376,
+      "ai": {
+        "shortSummary": "[mock] The agent that grows with you",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 376 stars 増。"
+      }
+    },
+    {
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 68990,
+      "forks": 8290,
+      "starsToday": 1573,
+      "ai": {
+        "shortSummary": "[mock] Hindsight: Agent Memory That Learns",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 1573 stars 増。"
+      }
+    },
+    {
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "languageColor": "#663399",
+      "stars": 10449,
+      "forks": 953,
+      "starsToday": 232,
+      "ai": {
+        "shortSummary": "[mock] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 232 stars 増。"
+      }
+    },
+    {
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3947,
+      "forks": 93,
+      "starsToday": 918,
+      "ai": {
+        "shortSummary": "[mock] A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 918 stars 増。"
+      }
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 91944,
+      "forks": 14407,
+      "starsToday": 104,
+      "ai": {
+        "shortSummary": "[mock] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 104 stars 増。"
+      }
+    },
+    {
+      "fullName": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 2778,
+      "forks": 348,
+      "starsToday": 200,
+      "ai": {
+        "shortSummary": "[mock] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 200 stars 増。"
+      }
+    },
+    {
+      "fullName": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 79329,
+      "forks": 26192,
+      "starsToday": 202,
+      "ai": {
+        "shortSummary": "[mock] Free and Open Source, Distributed, RESTful Search Engine",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 202 stars 増。"
+      }
+    },
+    {
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6793,
+      "forks": 980,
+      "starsToday": 504,
+      "ai": {
+        "shortSummary": "[mock] The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows a",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 504 stars 増。"
       }
     }
   ]
