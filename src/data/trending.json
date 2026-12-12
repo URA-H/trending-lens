@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T11:53:55.993Z",
+  "fetchedAt": "2026-12-12T12:06:07.269Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
@@ -10,193 +10,13 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 36133,
-      "forks": 2461,
-      "starsToday": 469,
+      "stars": 37376,
+      "forks": 2513,
+      "starsToday": 1273,
       "ai": {
         "shortSummary": "[mock] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 469 stars 増。"
-      }
-    },
-    {
-      "fullName": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 84423,
-      "forks": 5788,
-      "starsToday": 453,
-      "ai": {
-        "shortSummary": "[mock] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 453 stars 増。"
-      }
-    },
-    {
-      "fullName": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 22601,
-      "forks": 2141,
-      "starsToday": 1555,
-      "ai": {
-        "shortSummary": "[mock] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1555 stars 増。"
-      }
-    },
-    {
-      "fullName": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 92633,
-      "forks": 14516,
-      "starsToday": 673,
-      "ai": {
-        "shortSummary": "[mock] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 673 stars 増。"
-      }
-    },
-    {
-      "fullName": "KKKKhazix/khazix-skills",
-      "url": "https://github.com/KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 23320,
-      "forks": 2440,
-      "starsToday": 175,
-      "ai": {
-        "shortSummary": "[mock] 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ ag",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 175 stars 増。"
-      }
-    },
-    {
-      "fullName": "hindsightai/hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 70211,
-      "forks": 8551,
-      "starsToday": 1288,
-      "ai": {
-        "shortSummary": "[mock] Hindsight: Agent Memory That Learns",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1288 stars 増。"
-      }
-    },
-    {
-      "fullName": "forcedotcom/sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 1439,
-      "forks": 490,
-      "starsToday": 213,
-      "ai": {
-        "shortSummary": "[mock] Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 213 stars 増。"
-      }
-    },
-    {
-      "fullName": "MiniMax-AI/minimax-code",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 3195,
-      "forks": 431,
-      "starsToday": 413,
-      "ai": {
-        "shortSummary": "[mock] MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 413 stars 増。"
-      }
-    },
-    {
-      "fullName": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 9932,
-      "forks": 1691,
-      "starsToday": 24,
-      "ai": {
-        "shortSummary": "[mock] Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that run",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 24 stars 増。"
-      }
-    },
-    {
-      "fullName": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 208831,
-      "forks": 12135,
-      "starsToday": 645,
-      "ai": {
-        "shortSummary": "[mock] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 645 stars 増。"
-      }
-    },
-    {
-      "fullName": "weave-os/router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5849,
-      "forks": 298,
-      "starsToday": 65,
-      "ai": {
-        "shortSummary": "[mock] Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 65 stars 増。"
-      }
-    },
-    {
-      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": null,
-      "language": "Lua",
-      "languageColor": "#000080",
-      "stars": 2031,
-      "forks": 562,
-      "starsToday": 12,
-      "ai": {
-        "shortSummary": "[mock] PathOfBuildingCommunity/PathOfBuilding-PoE2 (no description)",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 12 stars 増。"
-      }
-    },
-    {
-      "fullName": "XiaomingX/ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "languageColor": "#663399",
-      "stars": 11779,
-      "forks": 1079,
-      "starsToday": 1312,
-      "ai": {
-        "shortSummary": "[mock] ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1312 stars 増。"
+        "whyTrending": "[mock] 直近で 1273 stars 増。"
       }
     },
     {
@@ -205,28 +25,163 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5052,
-      "forks": 191,
-      "starsToday": 1078,
+      "stars": 5687,
+      "forks": 330,
+      "starsToday": 648,
       "ai": {
         "shortSummary": "[mock] A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 1078 stars 増。"
+        "whyTrending": "[mock] 直近で 648 stars 増。"
       }
     },
     {
-      "fullName": "xtool-org/xtool",
-      "url": "https://github.com/xtool-org/xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 17185,
-      "forks": 1122,
-      "starsToday": 531,
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 23515,
+      "forks": 2295,
+      "starsToday": 926,
       "ai": {
-        "shortSummary": "[mock] Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "shortSummary": "[mock] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 926 stars 増。"
+      }
+    },
+    {
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38526,
+      "forks": 13929,
+      "starsToday": 1501,
+      "ai": {
+        "shortSummary": "[mock] ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 1501 stars 増。"
+      }
+    },
+    {
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": null,
+      "language": "Lua",
+      "languageColor": "#000080",
+      "stars": 2140,
+      "forks": 665,
+      "starsToday": 108,
+      "ai": {
+        "shortSummary": "[mock] PathOfBuildingCommunity/PathOfBuilding-PoE2 (no description)",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 531 stars 増。"
+        "whyTrending": "[mock] 直近で 108 stars 増。"
+      }
+    },
+    {
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 85826,
+      "forks": 5964,
+      "starsToday": 1418,
+      "ai": {
+        "shortSummary": "[mock] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 1418 stars 増。"
+      }
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 93207,
+      "forks": 14664,
+      "starsToday": 608,
+      "ai": {
+        "shortSummary": "[mock] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 608 stars 増。"
+      }
+    },
+    {
+      "fullName": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 15317,
+      "forks": 1966,
+      "starsToday": 223,
+      "ai": {
+        "shortSummary": "[mock] The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any mode",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 223 stars 増。"
+      }
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 270837,
+      "forks": 61906,
+      "starsToday": 336,
+      "ai": {
+        "shortSummary": "[mock] The agent that grows with you",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 336 stars 増。"
+      }
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 209937,
+      "forks": 12311,
+      "starsToday": 1110,
+      "ai": {
+        "shortSummary": "[mock] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 1110 stars 増。"
+      }
+    },
+    {
+      "fullName": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6138,
+      "forks": 313,
+      "starsToday": 293,
+      "ai": {
+        "shortSummary": "[mock] Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 293 stars 増。"
+      }
+    },
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 9018,
+      "forks": 938,
+      "starsToday": 1638,
+      "ai": {
+        "shortSummary": "[mock] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 1638 stars 増。"
       }
     }
   ]
