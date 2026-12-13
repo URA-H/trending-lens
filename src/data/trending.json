@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T12:06:07.269Z",
+  "fetchedAt": "2026-12-13T09:53:19.802Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
@@ -10,13 +10,13 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 37376,
-      "forks": 2513,
-      "starsToday": 1273,
+      "stars": 38289,
+      "forks": 2742,
+      "starsToday": 1274,
       "ai": {
         "shortSummary": "[mock] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 1273 stars 増。"
+        "whyTrending": "[mock] 直近で 1274 stars 増。"
       }
     },
     {
@@ -25,13 +25,13 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5687,
-      "forks": 330,
-      "starsToday": 648,
+      "stars": 6218,
+      "forks": 544,
+      "starsToday": 649,
       "ai": {
         "shortSummary": "[mock] A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 648 stars 増。"
+        "whyTrending": "[mock] 直近で 649 stars 増。"
       }
     },
     {
@@ -40,13 +40,13 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 23515,
-      "forks": 2295,
-      "starsToday": 926,
+      "stars": 24222,
+      "forks": 2533,
+      "starsToday": 927,
       "ai": {
         "shortSummary": "[mock] AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 926 stars 増。"
+        "whyTrending": "[mock] 直近で 927 stars 増。"
       }
     },
     {
@@ -55,13 +55,13 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 38526,
-      "forks": 13929,
-      "starsToday": 1501,
+      "stars": 39664,
+      "forks": 14464,
+      "starsToday": 1090,
       "ai": {
         "shortSummary": "[mock] ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 1501 stars 増。"
+        "whyTrending": "[mock] 直近で 1090 stars 増。"
       }
     },
     {
@@ -70,8 +70,8 @@
       "description": null,
       "language": "Lua",
       "languageColor": "#000080",
-      "stars": 2140,
-      "forks": 665,
+      "stars": 2235,
+      "forks": 871,
       "starsToday": 108,
       "ai": {
         "shortSummary": "[mock] PathOfBuildingCommunity/PathOfBuilding-PoE2 (no description)",
@@ -85,13 +85,13 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 85826,
-      "forks": 5964,
-      "starsToday": 1418,
+      "stars": 86536,
+      "forks": 6239,
+      "starsToday": 1416,
       "ai": {
         "shortSummary": "[mock] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 1418 stars 増。"
+        "whyTrending": "[mock] 直近で 1416 stars 増。"
       }
     },
     {
@@ -100,13 +100,13 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 93207,
-      "forks": 14664,
-      "starsToday": 608,
+      "stars": 93743,
+      "forks": 14827,
+      "starsToday": 607,
       "ai": {
         "shortSummary": "[mock] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 608 stars 増。"
+        "whyTrending": "[mock] 直近で 607 stars 増。"
       }
     },
     {
@@ -115,13 +115,13 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 15317,
-      "forks": 1966,
-      "starsToday": 223,
+      "stars": 15647,
+      "forks": 2234,
+      "starsToday": 229,
       "ai": {
         "shortSummary": "[mock] The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any mode",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 223 stars 増。"
+        "whyTrending": "[mock] 直近で 229 stars 増。"
       }
     },
     {
@@ -130,13 +130,13 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 270837,
-      "forks": 61906,
-      "starsToday": 336,
+      "stars": 271321,
+      "forks": 62209,
+      "starsToday": 342,
       "ai": {
         "shortSummary": "[mock] The agent that grows with you",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 336 stars 増。"
+        "whyTrending": "[mock] 直近で 342 stars 増。"
       }
     },
     {
@@ -145,13 +145,13 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 209937,
-      "forks": 12311,
-      "starsToday": 1110,
+      "stars": 211072,
+      "forks": 12606,
+      "starsToday": 1109,
       "ai": {
         "shortSummary": "[mock] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 1110 stars 増。"
+        "whyTrending": "[mock] 直近で 1109 stars 増。"
       }
     },
     {
@@ -160,8 +160,8 @@
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6138,
-      "forks": 313,
+      "stars": 6406,
+      "forks": 475,
       "starsToday": 293,
       "ai": {
         "shortSummary": "[mock] Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
@@ -175,13 +175,13 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 9018,
-      "forks": 938,
-      "starsToday": 1638,
+      "stars": 10418,
+      "forks": 1299,
+      "starsToday": 1618,
       "ai": {
         "shortSummary": "[mock] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1638 stars 増。"
+        "whyTrending": "[mock] 直近で 1618 stars 増。"
       }
     }
   ]
