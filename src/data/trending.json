@@ -1,112 +1,37 @@
 {
-  "fetchedAt": "2026-12-14T10:25:56.061Z",
+  "fetchedAt": "2026-12-15T16:23:01.707Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
     {
-      "fullName": "mksglu/context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 39795,
-      "forks": 2822,
-      "starsToday": 1059,
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 15241,
+      "forks": 2750,
+      "starsToday": 1689,
       "ai": {
-        "shortSummary": "[mock] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 1059 stars 増。"
+        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 1689 stars 増。"
       }
     },
     {
-      "fullName": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 212766,
-      "forks": 12856,
-      "starsToday": 1316,
-      "ai": {
-        "shortSummary": "[mock] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 1316 stars 増。"
-      }
-    },
-    {
-      "fullName": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 87407,
-      "forks": 6436,
-      "starsToday": 820,
-      "ai": {
-        "shortSummary": "[mock] A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 820 stars 増。"
-      }
-    },
-    {
-      "fullName": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 13734,
-      "forks": 1761,
-      "starsToday": 1646,
+      "stars": 106175,
+      "forks": 10046,
+      "starsToday": 3188,
       "ai": {
-        "shortSummary": "[mock] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game",
+        "shortSummary": "[mock] Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1646 stars 増。"
-      }
-    },
-    {
-      "fullName": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 94596,
-      "forks": 15007,
-      "starsToday": 604,
-      "ai": {
-        "shortSummary": "[mock] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 604 stars 増。"
-      }
-    },
-    {
-      "fullName": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 53741,
-      "forks": 6509,
-      "starsToday": 83,
-      "ai": {
-        "shortSummary": "[mock] Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploit",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 83 stars 増。"
-      }
-    },
-    {
-      "fullName": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 40484,
-      "forks": 2816,
-      "starsToday": 202,
-      "ai": {
-        "shortSummary": "[mock] Hundreds of models & providers. One command to find what runs on your hardware.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 202 stars 増。"
+        "whyTrending": "[mock] 直近で 3188 stars 増。"
       }
     },
     {
@@ -115,13 +40,73 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 271952,
-      "forks": 62505,
-      "starsToday": 576,
+      "stars": 272772,
+      "forks": 62524,
+      "starsToday": 671,
       "ai": {
         "shortSummary": "[mock] The agent that grows with you",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 576 stars 増。"
+        "whyTrending": "[mock] 直近で 671 stars 増。"
+      }
+    },
+    {
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 13672,
+      "forks": 2540,
+      "starsToday": 1215,
+      "ai": {
+        "shortSummary": "[mock] Minecraft 26.3 rewritten in Rust.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 1215 stars 増。"
+      }
+    },
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 17094,
+      "forks": 2005,
+      "starsToday": 2655,
+      "ai": {
+        "shortSummary": "[mock] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 2655 stars 増。"
+      }
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 338287,
+      "forks": 30199,
+      "starsToday": 589,
+      "ai": {
+        "shortSummary": "[mock] An agentic skills framework & software development methodology that works.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 589 stars 増。"
+      }
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 40954,
+      "forks": 2707,
+      "starsToday": 970,
+      "ai": {
+        "shortSummary": "[mock] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 970 stars 増。"
       }
     },
     {
@@ -130,58 +115,58 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 49224,
-      "forks": 8246,
-      "starsToday": 67,
+      "stars": 49358,
+      "forks": 8269,
+      "starsToday": 109,
       "ai": {
         "shortSummary": "[mock] Kronos: A Foundation Model for the Language of Financial Markets",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 67 stars 増。"
+        "whyTrending": "[mock] 直近で 109 stars 増。"
       }
     },
     {
-      "fullName": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 10455,
-      "forks": 1951,
-      "starsToday": 31,
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 347960,
+      "forks": 29556,
+      "starsToday": 904,
       "ai": {
-        "shortSummary": "[mock] Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that run",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 31 stars 増。"
+        "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 904 stars 増。"
       }
     },
     {
-      "fullName": "antoniaci/blackbird",
-      "url": "https://github.com/antoniaci/blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 11140,
-      "forks": 1722,
-      "starsToday": 67,
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 1621,
+      "forks": 194,
+      "starsToday": 616,
       "ai": {
-        "shortSummary": "[mock] An OSINT tool to search for accounts by username and email in social networks.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 67 stars 増。"
-      }
-    },
-    {
-      "fullName": "abhinavxd/libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4541,
-      "forks": 589,
-      "starsToday": 134,
-      "ai": {
-        "shortSummary": "[mock] Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "shortSummary": "[mock] A fast, native Microsoft Teams chat client.",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 134 stars 増。"
+        "whyTrending": "[mock] 直近で 616 stars 増。"
+      }
+    },
+    {
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 8993,
+      "forks": 1179,
+      "starsToday": 62,
+      "ai": {
+        "shortSummary": "[mock] OpenAI Plugins",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 62 stars 増。"
       }
     }
   ]
