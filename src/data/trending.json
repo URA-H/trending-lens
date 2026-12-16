@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T16:23:01.707Z",
+  "fetchedAt": "2026-12-16T10:03:18.127Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
@@ -10,13 +10,13 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15241,
-      "forks": 2750,
-      "starsToday": 1689,
+      "stars": 17026,
+      "forks": 3014,
+      "starsToday": 1685,
       "ai": {
         "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1689 stars 増。"
+        "whyTrending": "[mock] 直近で 1685 stars 増。"
       }
     },
     {
@@ -25,13 +25,13 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 106175,
-      "forks": 10046,
-      "starsToday": 3188,
+      "stars": 107661,
+      "forks": 10148,
+      "starsToday": 3193,
       "ai": {
         "shortSummary": "[mock] Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTM",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 3188 stars 増。"
+        "whyTrending": "[mock] 直近で 3193 stars 増。"
       }
     },
     {
@@ -40,13 +40,13 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 272772,
-      "forks": 62524,
-      "starsToday": 671,
+      "stars": 273310,
+      "forks": 62638,
+      "starsToday": 672,
       "ai": {
         "shortSummary": "[mock] The agent that grows with you",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 671 stars 増。"
+        "whyTrending": "[mock] 直近で 672 stars 増。"
       }
     },
     {
@@ -55,13 +55,13 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13672,
-      "forks": 2540,
-      "starsToday": 1215,
+      "stars": 14391,
+      "forks": 2580,
+      "starsToday": 1216,
       "ai": {
         "shortSummary": "[mock] Minecraft 26.3 rewritten in Rust.",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 1215 stars 増。"
+        "whyTrending": "[mock] 直近で 1216 stars 増。"
       }
     },
     {
@@ -70,13 +70,13 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 17094,
-      "forks": 2005,
-      "starsToday": 2655,
+      "stars": 18147,
+      "forks": 2134,
+      "starsToday": 2654,
       "ai": {
         "shortSummary": "[mock] 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 2655 stars 増。"
+        "whyTrending": "[mock] 直近で 2654 stars 増。"
       }
     },
     {
@@ -85,13 +85,13 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 338287,
-      "forks": 30199,
-      "starsToday": 589,
+      "stars": 338866,
+      "forks": 30235,
+      "starsToday": 588,
       "ai": {
         "shortSummary": "[mock] An agentic skills framework & software development methodology that works.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 589 stars 増。"
+        "whyTrending": "[mock] 直近で 588 stars 増。"
       }
     },
     {
@@ -100,13 +100,13 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 40954,
-      "forks": 2707,
-      "starsToday": 970,
+      "stars": 41516,
+      "forks": 2762,
+      "starsToday": 968,
       "ai": {
         "shortSummary": "[mock] Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in cont",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 970 stars 増。"
+        "whyTrending": "[mock] 直近で 968 stars 増。"
       }
     },
     {
@@ -115,13 +115,13 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 49358,
-      "forks": 8269,
-      "starsToday": 109,
+      "stars": 49613,
+      "forks": 8302,
+      "starsToday": 76,
       "ai": {
         "shortSummary": "[mock] Kronos: A Foundation Model for the Language of Financial Markets",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 109 stars 増。"
+        "whyTrending": "[mock] 直近で 76 stars 増。"
       }
     },
     {
@@ -130,13 +130,13 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 347960,
-      "forks": 29556,
-      "starsToday": 904,
+      "stars": 348863,
+      "forks": 29636,
+      "starsToday": 953,
       "ai": {
         "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 904 stars 増。"
+        "whyTrending": "[mock] 直近で 953 stars 増。"
       }
     },
     {
@@ -145,13 +145,13 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 1621,
-      "forks": 194,
-      "starsToday": 616,
+      "stars": 2173,
+      "forks": 252,
+      "starsToday": 621,
       "ai": {
         "shortSummary": "[mock] A fast, native Microsoft Teams chat client.",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 616 stars 増。"
+        "whyTrending": "[mock] 直近で 621 stars 増。"
       }
     },
     {
@@ -160,13 +160,13 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 8993,
-      "forks": 1179,
-      "starsToday": 62,
+      "stars": 9435,
+      "forks": 1218,
+      "starsToday": 106,
       "ai": {
         "shortSummary": "[mock] OpenAI Plugins",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 62 stars 増。"
+        "whyTrending": "[mock] 直近で 106 stars 増。"
       }
     }
   ]
