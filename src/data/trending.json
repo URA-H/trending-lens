@@ -1,52 +1,67 @@
 {
-  "fetchedAt": "2026-12-18T01:55:19.572Z",
+  "fetchedAt": "2026-12-19T01:51:53.722Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
-    {
-      "fullName": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": 11294,
-      "forks": 1343,
-      "starsToday": 1248,
-      "ai": {
-        "shortSummary": "[mock] OpenAI Plugins",
-        "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 1248 stars 増。"
-      }
-    },
     {
       "fullName": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 350904,
-      "forks": 29749,
-      "starsToday": 1347,
+      "stars": 352087,
+      "forks": 29851,
+      "starsToday": 1243,
       "ai": {
         "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1347 stars 増。"
+        "whyTrending": "[mock] 直近で 1243 stars 増。"
       }
     },
     {
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 72566,
-      "forks": 7104,
-      "starsToday": 1265,
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 4077,
+      "forks": 277,
+      "starsToday": 677,
       "ai": {
-        "shortSummary": "[mock] from vibe coding to agentic engineering - practice makes claude perfect",
+        "shortSummary": "[mock] Cinematic launch films and motion design from code, directed by your coding agent.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1265 stars 増。"
+        "whyTrending": "[mock] 直近で 677 stars 増。"
+      }
+    },
+    {
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 12019,
+      "forks": 1403,
+      "starsToday": 1136,
+      "ai": {
+        "shortSummary": "[mock] OpenAI Plugins",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 1136 stars 増。"
+      }
+    },
+    {
+      "fullName": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 41990,
+      "forks": 8563,
+      "starsToday": 24,
+      "ai": {
+        "shortSummary": "[mock] The PHP Interpreter",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 24 stars 増。"
       }
     },
     {
@@ -55,43 +70,13 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 5999,
-      "forks": 644,
-      "starsToday": 265,
+      "stars": 6598,
+      "forks": 679,
+      "starsToday": 718,
       "ai": {
         "shortSummary": "[mock] Skills for the Gemini API, SDK and model/agent interactions",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 265 stars 増。"
-      }
-    },
-    {
-      "fullName": "danieldaeschle/rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3075,
-      "forks": 327,
-      "starsToday": 670,
-      "ai": {
-        "shortSummary": "[mock] A fast, native Microsoft Teams chat client.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 670 stars 増。"
-      }
-    },
-    {
-      "fullName": "gofiber/fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40986,
-      "forks": 2251,
-      "starsToday": 385,
-      "ai": {
-        "shortSummary": "[mock] ⚡️ Express inspired web framework written in Go",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 385 stars 増。"
+        "whyTrending": "[mock] 直近で 718 stars 増。"
       }
     },
     {
@@ -100,58 +85,28 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 65356,
-      "forks": 11581,
-      "starsToday": 218,
+      "stars": 65850,
+      "forks": 11617,
+      "starsToday": 719,
       "ai": {
         "shortSummary": "[mock] openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 218 stars 増。"
+        "whyTrending": "[mock] 直近で 719 stars 増。"
       }
     },
     {
-      "fullName": "aquasecurity/trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40823,
-      "forks": 1082,
-      "starsToday": 369,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 73613,
+      "forks": 7146,
+      "starsToday": 1184,
       "ai": {
-        "shortSummary": "[mock] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 369 stars 増。"
-      }
-    },
-    {
-      "fullName": "Zaneris/passenger",
-      "url": "https://github.com/Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "language": "C#",
-      "languageColor": "#7355dd",
-      "stars": 2164,
-      "forks": 151,
-      "starsToday": 386,
-      "ai": {
-        "shortSummary": "[mock] A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database to",
+        "shortSummary": "[mock] from vibe coding to agentic engineering - practice makes claude perfect",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 386 stars 増。"
-      }
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 19223,
-      "forks": 3254,
-      "starsToday": 1419,
-      "ai": {
-        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1419 stars 増。"
+        "whyTrending": "[mock] 直近で 1184 stars 増。"
       }
     },
     {
@@ -160,13 +115,88 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 339819,
-      "forks": 30258,
-      "starsToday": 571,
+      "stars": 340466,
+      "forks": 30302,
+      "starsToday": 712,
       "ai": {
         "shortSummary": "[mock] An agentic skills framework & software development methodology that works.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 571 stars 増。"
+        "whyTrending": "[mock] 直近で 712 stars 増。"
+      }
+    },
+    {
+      "fullName": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 4035,
+      "forks": 758,
+      "starsToday": 68,
+      "ai": {
+        "shortSummary": "[mock] Open, Multi-modal Catalog for Data & AI",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 68 stars 増。"
+      }
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 10587,
+      "forks": 886,
+      "starsToday": 24,
+      "ai": {
+        "shortSummary": "[mock] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 24 stars 増。"
+      }
+    },
+    {
+      "fullName": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41117,
+      "forks": 1090,
+      "starsToday": 323,
+      "ai": {
+        "shortSummary": "[mock] Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 323 stars 増。"
+      }
+    },
+    {
+      "fullName": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 3517,
+      "forks": 3080,
+      "starsToday": 22,
+      "ai": {
+        "shortSummary": "[mock] Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 22 stars 増。"
+      }
+    },
+    {
+      "fullName": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 3836,
+      "forks": 892,
+      "starsToday": 38,
+      "ai": {
+        "shortSummary": "[mock] PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 38 stars 増。"
       }
     }
   ]
