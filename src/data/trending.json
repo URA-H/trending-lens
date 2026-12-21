@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T01:39:21.304Z",
+  "fetchedAt": "2026-12-21T01:47:42.094Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
@@ -10,43 +10,13 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 2985,
-      "forks": 287,
-      "starsToday": 351,
+      "stars": 4323,
+      "forks": 390,
+      "starsToday": 1240,
       "ai": {
         "shortSummary": "[mock] An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 351 stars 増。"
-      }
-    },
-    {
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 5365,
-      "forks": 341,
-      "starsToday": 1319,
-      "ai": {
-        "shortSummary": "[mock] Cinematic launch films and motion design from code, directed by your coding agent.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1319 stars 増。"
-      }
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 52175,
-      "forks": 7597,
-      "starsToday": 91,
-      "ai": {
-        "shortSummary": "[mock] 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection ",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 91 stars 増。"
+        "whyTrending": "[mock] 直近で 1240 stars 増。"
       }
     },
     {
@@ -55,73 +25,58 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 471,
-      "forks": 271,
-      "starsToday": 21,
+      "stars": 848,
+      "forks": 328,
+      "starsToday": 327,
       "ai": {
         "shortSummary": "[mock] The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by ",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 21 stars 増。"
+        "whyTrending": "[mock] 直近で 327 stars 増。"
       }
     },
     {
-      "fullName": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 353085,
-      "forks": 29930,
-      "starsToday": 1170,
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6960,
+      "forks": 457,
+      "starsToday": 1369,
       "ai": {
-        "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
+        "shortSummary": "[mock] Cinematic launch films and motion design from code, directed by your coding agent.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1170 stars 増。"
+        "whyTrending": "[mock] 直近で 1369 stars 増。"
       }
     },
     {
-      "fullName": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 66211,
-      "forks": 11640,
-      "starsToday": 382,
+      "fullName": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 23369,
+      "forks": 2065,
+      "starsToday": 57,
       "ai": {
-        "shortSummary": "[mock] openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 382 stars 増。"
+        "shortSummary": "[mock] AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 57 stars 増。"
       }
     },
     {
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "fullName": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 11108,
-      "forks": 906,
-      "starsToday": 595,
+      "stars": 23085,
+      "forks": 2729,
+      "starsToday": 180,
       "ai": {
-        "shortSummary": "[mock] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "shortSummary": "[mock] High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 595 stars 増。"
-      }
-    },
-    {
-      "fullName": "NVIDIA/physicsnemo",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 4139,
-      "forks": 908,
-      "starsToday": 304,
-      "ai": {
-        "shortSummary": "[mock] PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 304 stars 増。"
+        "whyTrending": "[mock] 直近で 180 stars 増。"
       }
     },
     {
@@ -130,43 +85,73 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 24871,
-      "forks": 2446,
-      "starsToday": 77,
+      "stars": 25064,
+      "forks": 2460,
+      "starsToday": 202,
       "ai": {
         "shortSummary": "[mock] DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 77 stars 増。"
+        "whyTrending": "[mock] 直近で 202 stars 増。"
       }
     },
     {
-      "fullName": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15765,
-      "forks": 3268,
-      "starsToday": 299,
+      "stars": 52816,
+      "forks": 7647,
+      "starsToday": 613,
       "ai": {
-        "shortSummary": "[mock] HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools",
+        "shortSummary": "[mock] 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection ",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 299 stars 増。"
+        "whyTrending": "[mock] 直近で 613 stars 増。"
       }
     },
     {
-      "fullName": "seemoo-lab/openhaystack",
-      "url": "https://github.com/seemoo-lab/openhaystack",
-      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "language": "Swift",
-      "languageColor": "#F05138",
-      "stars": 14973,
-      "forks": 751,
-      "starsToday": 128,
+      "fullName": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": null,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 30977,
+      "forks": 3079,
+      "starsToday": 352,
       "ai": {
-        "shortSummary": "[mock] Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 128 stars 増。"
+        "shortSummary": "[mock] google-research/harness2 (no description)",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 352 stars 増。"
+      }
+    },
+    {
+      "fullName": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 12994,
+      "forks": 1842,
+      "starsToday": 188,
+      "ai": {
+        "shortSummary": "[mock] claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 188 stars 増。"
+      }
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 11826,
+      "forks": 942,
+      "starsToday": 533,
+      "ai": {
+        "shortSummary": "[mock] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 533 stars 増。"
       }
     },
     {
@@ -175,43 +160,58 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 122340,
-      "forks": 7957,
-      "starsToday": 165,
+      "stars": 123008,
+      "forks": 7981,
+      "starsToday": 682,
       "ai": {
         "shortSummary": "[mock] High performance self-hosted photo and video management solution.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 165 stars 増。"
+        "whyTrending": "[mock] 直近で 682 stars 増。"
       }
     },
     {
-      "fullName": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 7114,
-      "forks": 718,
-      "starsToday": 464,
+      "fullName": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 3006,
+      "forks": 546,
+      "starsToday": 511,
       "ai": {
-        "shortSummary": "[mock] Skills for the Gemini API, SDK and model/agent interactions",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 464 stars 増。"
+        "shortSummary": "[mock] The #1 Open Source Pentest Harness",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 511 stars 増。"
       }
     },
     {
-      "fullName": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "fullName": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 952,
+      "forks": 177,
+      "starsToday": 42,
+      "ai": {
+        "shortSummary": "[mock] Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 42 stars 増。"
+      }
+    },
+    {
+      "fullName": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 40727,
-      "forks": 6573,
-      "starsToday": 78,
+      "stars": 131572,
+      "forks": 14816,
+      "starsToday": 659,
       "ai": {
-        "shortSummary": "[mock] \"Vibe-Trading: Your Personal Trading Agent\"",
+        "shortSummary": "[mock] VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & ",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 78 stars 増。"
+        "whyTrending": "[mock] 直近で 659 stars 増。"
       }
     }
   ]
