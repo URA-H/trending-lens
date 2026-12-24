@@ -1,217 +1,202 @@
 {
-  "fetchedAt": "2026-12-23T03:02:53.329Z",
+  "fetchedAt": "2026-12-24T02:59:35.175Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
     {
-      "fullName": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "fullName": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 9055,
-      "forks": 795,
-      "starsToday": 2518,
+      "stars": 29567,
+      "forks": 6804,
+      "starsToday": 14,
       "ai": {
-        "shortSummary": "[mock] NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "shortSummary": "[mock] The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and ",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 2518 stars 増。"
+        "whyTrending": "[mock] 直近で 14 stars 増。"
       }
     },
     {
-      "fullName": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "fullName": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 8320,
-      "forks": 750,
-      "starsToday": 2312,
+      "stars": 30197,
+      "forks": 3407,
+      "starsToday": 34,
       "ai": {
-        "shortSummary": "[mock] An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "shortSummary": "[mock] Data validation using Python type hints",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 2312 stars 増。"
+        "whyTrending": "[mock] 直近で 34 stars 増。"
       }
     },
     {
-      "fullName": "deepseek-ai/3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 12194,
-      "forks": 1293,
-      "starsToday": 568,
+      "fullName": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 34465,
+      "forks": 15792,
+      "starsToday": 17,
       "ai": {
-        "shortSummary": "[mock] A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "shortSummary": "[mock] Apache Kafka - A distributed event streaming platform",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 568 stars 増。"
+        "whyTrending": "[mock] 直近で 17 stars 増。"
       }
     },
     {
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 8027,
-      "forks": 802,
-      "starsToday": 324,
-      "ai": {
-        "shortSummary": "[mock] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 324 stars 増。"
-      }
-    },
-    {
-      "fullName": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 26777,
-      "forks": 2232,
-      "starsToday": 117,
-      "ai": {
-        "shortSummary": "[mock] Agent Skills for Google products and technologies",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 117 stars 増。"
-      }
-    },
-    {
-      "fullName": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 54248,
-      "forks": 7777,
-      "starsToday": 828,
-      "ai": {
-        "shortSummary": "[mock] 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection ",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 828 stars 増。"
-      }
-    },
-    {
-      "fullName": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 42499,
-      "forks": 6758,
-      "starsToday": 838,
-      "ai": {
-        "shortSummary": "[mock] \"Vibe-Trading: Your Personal Trading Agent\"",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 838 stars 増。"
-      }
-    },
-    {
-      "fullName": "NVIDIA/garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 12568,
-      "forks": 1879,
-      "starsToday": 1025,
-      "ai": {
-        "shortSummary": "[mock] the LLM vulnerability scanner",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1025 stars 増。"
-      }
-    },
-    {
-      "fullName": "google-research/harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": null,
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 32523,
-      "forks": 3210,
-      "starsToday": 510,
-      "ai": {
-        "shortSummary": "[mock] google-research/harness2 (no description)",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 510 stars 増。"
-      }
-    },
-    {
-      "fullName": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 60053,
-      "forks": 4656,
-      "starsToday": 63,
-      "ai": {
-        "shortSummary": "[mock] Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 63 stars 増。"
-      }
-    },
-    {
-      "fullName": "openhackai/OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
+      "fullName": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 5087,
-      "forks": 790,
-      "starsToday": 1089,
+      "stars": 37209,
+      "forks": 1264,
+      "starsToday": 1,
       "ai": {
-        "shortSummary": "[mock] The #1 Open Source Pentest Harness",
+        "shortSummary": "[mock] A declarative, efficient, and flexible JavaScript library for building user interfaces.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1089 stars 増。"
+        "whyTrending": "[mock] 直近で 1 stars 増。"
       }
     },
     {
-      "fullName": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 13211,
-      "forks": 1397,
-      "starsToday": 920,
-      "ai": {
-        "shortSummary": "[mock] Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI ",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 920 stars 増。"
-      }
-    },
-    {
-      "fullName": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 23772,
-      "forks": 2780,
-      "starsToday": 338,
-      "ai": {
-        "shortSummary": "[mock] High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 338 stars 増。"
-      }
-    },
-    {
-      "fullName": "twbs/bootstrap",
-      "url": "https://github.com/twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "fullName": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 175435,
-      "forks": 78584,
-      "starsToday": 22,
+      "stars": 90246,
+      "forks": 5463,
+      "starsToday": 24,
       "ai": {
-        "shortSummary": "[mock] The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+        "shortSummary": "[mock] web development for the rest of us",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 22 stars 増。"
+        "whyTrending": "[mock] 直近で 24 stars 増。"
+      }
+    },
+    {
+      "fullName": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 138416,
+      "forks": 19612,
+      "starsToday": 45,
+      "ai": {
+        "shortSummary": "[mock] The Go programming language",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 45 stars 増。"
+      }
+    },
+    {
+      "fullName": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 29180,
+      "forks": 9048,
+      "starsToday": 5,
+      "ai": {
+        "shortSummary": "[mock] Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single mac",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 5 stars 増。"
+      }
+    },
+    {
+      "fullName": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 99441,
+      "forks": 26724,
+      "starsToday": 55,
+      "ai": {
+        "shortSummary": "[mock] A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 55 stars 増。"
+      }
+    },
+    {
+      "fullName": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 215173,
+      "forks": 61969,
+      "starsToday": 139,
+      "ai": {
+        "shortSummary": "[mock] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 139 stars 増。"
+      }
+    },
+    {
+      "fullName": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 124535,
+      "forks": 18021,
+      "starsToday": 17,
+      "ai": {
+        "shortSummary": "[mock] Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 17 stars 増。"
+      }
+    },
+    {
+      "fullName": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 27783,
+      "forks": 5241,
+      "starsToday": 4,
+      "ai": {
+        "shortSummary": "[mock] Find and fix problems in your JavaScript code.",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 4 stars 増。"
+      }
+    },
+    {
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 110108,
+      "forks": 14184,
+      "starsToday": 649,
+      "ai": {
+        "shortSummary": "[mock] π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a sin",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 649 stars 増。"
+      }
+    },
+    {
+      "fullName": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 90908,
+      "forks": 8494,
+      "starsToday": 14,
+      "ai": {
+        "shortSummary": "[mock] The world’s fastest framework for building websites.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 14 stars 増。"
       }
     },
     {
@@ -220,28 +205,73 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 167461,
-      "forks": 17511,
-      "starsToday": 432,
+      "stars": 168657,
+      "forks": 17615,
+      "starsToday": 1249,
       "ai": {
         "shortSummary": "[mock] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 432 stars 増。"
+        "whyTrending": "[mock] 直近で 1249 stars 増。"
       }
     },
     {
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 13324,
-      "forks": 1009,
-      "starsToday": 802,
+      "fullName": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 28792,
+      "forks": 5881,
+      "starsToday": 7,
       "ai": {
-        "shortSummary": "[mock] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 802 stars 増。"
+        "shortSummary": "[mock] The MongoDB Database",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 7 stars 増。"
+      }
+    },
+    {
+      "fullName": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "stars": 38613,
+      "forks": 9417,
+      "starsToday": 23,
+      "ai": {
+        "shortSummary": "[mock] Open Source Identity and Access Management For Modern Applications and Services",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 23 stars 増。"
+      }
+    },
+    {
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 8737,
+      "forks": 867,
+      "starsToday": 851,
+      "ai": {
+        "shortSummary": "[mock] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 851 stars 増。"
+      }
+    },
+    {
+      "fullName": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 11280,
+      "forks": 931,
+      "starsToday": 2957,
+      "ai": {
+        "shortSummary": "[mock] NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 2957 stars 増。"
       }
     },
     {
@@ -250,73 +280,73 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 128600,
-      "forks": 16718,
-      "starsToday": 321,
+      "stars": 129019,
+      "forks": 16769,
+      "starsToday": 526,
       "ai": {
         "shortSummary": "[mock] AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 321 stars 増。"
+        "whyTrending": "[mock] 直近で 526 stars 増。"
       }
     },
     {
-      "fullName": "Jakubantalik/transitions.dev",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 7522,
-      "forks": 358,
-      "starsToday": 127,
-      "ai": {
-        "shortSummary": "[mock] UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 127 stars 増。"
-      }
-    },
-    {
-      "fullName": "vitejs/vite",
-      "url": "https://github.com/vitejs/vite",
-      "description": "Next generation frontend tooling. It's fast!",
+      "fullName": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 84825,
-      "forks": 9340,
-      "starsToday": 42,
+      "stars": 59243,
+      "forks": 5941,
+      "starsToday": 34,
       "ai": {
-        "shortSummary": "[mock] Next generation frontend tooling. It's fast!",
+        "shortSummary": "[mock] The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 42 stars 増。"
+        "whyTrending": "[mock] 直近で 34 stars 増。"
       }
     },
     {
-      "fullName": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 10565,
-      "forks": 654,
-      "starsToday": 1949,
+      "fullName": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 60435,
+      "forks": 4682,
+      "starsToday": 414,
       "ai": {
-        "shortSummary": "[mock] Cinematic launch films and motion design from code, directed by your coding agent.",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1949 stars 増。"
+        "shortSummary": "[mock] Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 414 stars 増。"
       }
     },
     {
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 100768,
-      "forks": 14744,
-      "starsToday": 417,
+      "fullName": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 122332,
+      "forks": 37472,
+      "starsToday": 150,
       "ai": {
-        "shortSummary": "[mock] real time face swap and one-click video deepfake with only a single image",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 417 stars 増。"
+        "shortSummary": "[mock] JavaScript 3D Library.",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 150 stars 増。"
+      }
+    },
+    {
+      "fullName": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40328,
+      "forks": 1447,
+      "starsToday": 4,
+      "ai": {
+        "shortSummary": "[mock] An extremely fast bundler for the web",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 4 stars 増。"
       }
     }
   ]
