@@ -1,22 +1,37 @@
 {
-  "fetchedAt": "2026-12-25T02:52:43.892Z",
+  "fetchedAt": "2026-12-26T02:43:40.880Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
     {
-      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 170232,
-      "forks": 17737,
-      "starsToday": 1251,
+      "stars": 18221,
+      "forks": 2575,
+      "starsToday": 950,
       "ai": {
-        "shortSummary": "[mock] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "shortSummary": "[mock] 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1251 stars 増。"
+        "whyTrending": "[mock] 直近で 950 stars 増。"
+      }
+    },
+    {
+      "fullName": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "languageColor": "#00B4AB",
+      "stars": 77845,
+      "forks": 3231,
+      "starsToday": 2375,
+      "ai": {
+        "shortSummary": "[mock] dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 2375 stars 増。"
       }
     },
     {
@@ -25,118 +40,13 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 9483,
-      "forks": 596,
-      "starsToday": 560,
+      "stars": 10244,
+      "forks": 637,
+      "starsToday": 870,
       "ai": {
         "shortSummary": "[mock] Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 560 stars 増。"
-      }
-    },
-    {
-      "fullName": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 27486,
-      "forks": 2275,
-      "starsToday": 267,
-      "ai": {
-        "shortSummary": "[mock] Agent Skills for Google products and technologies",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 267 stars 増。"
-      }
-    },
-    {
-      "fullName": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 12395,
-      "forks": 1052,
-      "starsToday": 1669,
-      "ai": {
-        "shortSummary": "[mock] NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1669 stars 増。"
-      }
-    },
-    {
-      "fullName": "earendil-works/pi",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 129447,
-      "forks": 16819,
-      "starsToday": 422,
-      "ai": {
-        "shortSummary": "[mock] AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 422 stars 増。"
-      }
-    },
-    {
-      "fullName": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 211146,
-      "forks": 13706,
-      "starsToday": 3035,
-      "ai": {
-        "shortSummary": "[mock] Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote r",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 3035 stars 増。"
-      }
-    },
-    {
-      "fullName": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 10182,
-      "forks": 952,
-      "starsToday": 986,
-      "ai": {
-        "shortSummary": "[mock] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 986 stars 増。"
-      }
-    },
-    {
-      "fullName": "f/prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "language": "MDX",
-      "languageColor": "#fcb32c",
-      "stars": 181201,
-      "forks": 22934,
-      "starsToday": 127,
-      "ai": {
-        "shortSummary": "[mock] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organizat",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 127 stars 増。"
-      }
-    },
-    {
-      "fullName": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 101999,
-      "forks": 14850,
-      "starsToday": 450,
-      "ai": {
-        "shortSummary": "[mock] real time face swap and one-click video deepfake with only a single image",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 450 stars 増。"
+        "whyTrending": "[mock] 直近で 870 stars 増。"
       }
     },
     {
@@ -145,88 +55,88 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 60895,
-      "forks": 4708,
-      "starsToday": 444,
+      "stars": 61299,
+      "forks": 4739,
+      "starsToday": 469,
       "ai": {
         "shortSummary": "[mock] Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precis",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 444 stars 増。"
+        "whyTrending": "[mock] 直近で 469 stars 増。"
       }
     },
     {
-      "fullName": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "fullName": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 65802,
-      "forks": 14384,
-      "starsToday": 75,
+      "stars": 30335,
+      "forks": 6846,
+      "starsToday": 69,
       "ai": {
-        "shortSummary": "[mock] The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
+        "shortSummary": "[mock] The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and ",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 75 stars 増。"
+        "whyTrending": "[mock] 直近で 69 stars 増。"
       }
     },
     {
-      "fullName": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 14228,
-      "forks": 1053,
-      "starsToday": 373,
-      "ai": {
-        "shortSummary": "[mock] Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 373 stars 増。"
-      }
-    },
-    {
-      "fullName": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
+      "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 211940,
-      "forks": 24705,
-      "starsToday": 414,
+      "stars": 171874,
+      "forks": 17874,
+      "starsToday": 1962,
       "ai": {
-        "shortSummary": "[mock] Public repository for Agent Skills",
+        "shortSummary": "[mock] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 414 stars 増。"
+        "whyTrending": "[mock] 直近で 1962 stars 増。"
       }
     },
     {
-      "fullName": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 111107,
-      "forks": 18369,
-      "starsToday": 1051,
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 11642,
+      "forks": 1072,
+      "starsToday": 1504,
       "ai": {
-        "shortSummary": "[mock] The best way to control Claude Code, Codex and more from any computer or phone",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1051 stars 増。"
+        "shortSummary": "[mock] Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 1504 stars 増。"
       }
     },
     {
-      "fullName": "anthropics/sandbox-runtime",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "fullName": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 3795,
+      "forks": 345,
+      "starsToday": 281,
+      "ai": {
+        "shortSummary": "[mock] Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word e",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 281 stars 増。"
+      }
+    },
+    {
+      "fullName": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 8423,
-      "forks": 760,
-      "starsToday": 435,
+      "stars": 9691,
+      "forks": 470,
+      "starsToday": 83,
       "ai": {
-        "shortSummary": "[mock] A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a ",
+        "shortSummary": "[mock] DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command instal",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 435 stars 増。"
+        "whyTrending": "[mock] 直近で 83 stars 増。"
       }
     },
     {
@@ -235,43 +145,88 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 9892,
-      "forks": 586,
-      "starsToday": 118,
+      "stars": 10254,
+      "forks": 605,
+      "starsToday": 294,
       "ai": {
         "shortSummary": "[mock] A secure Python sandbox, written in Rust, for code written by AI.",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 118 stars 増。"
+        "whyTrending": "[mock] 直近で 294 stars 増。"
       }
     },
     {
-      "fullName": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 17075,
-      "forks": 2465,
-      "starsToday": 361,
+      "fullName": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2521,
+      "forks": 160,
+      "starsToday": 340,
       "ai": {
-        "shortSummary": "[mock] 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 361 stars 増。"
+        "shortSummary": "[mock] Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 340 stars 増。"
       }
     },
     {
-      "fullName": "x119/OpenIHU",
-      "url": "https://github.com/x119/OpenIHU",
-      "description": "Take control of your Volvo.",
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 26080,
+      "forks": 1712,
+      "starsToday": 354,
+      "ai": {
+        "shortSummary": "[mock] The Open Standard for Generative UI",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 354 stars 増。"
+      }
+    },
+    {
+      "fullName": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 248,
-      "forks": 53,
-      "starsToday": 37,
+      "stars": 66074,
+      "forks": 14425,
+      "starsToday": 271,
       "ai": {
-        "shortSummary": "[mock] Take control of your Volvo.",
+        "shortSummary": "[mock] The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 37 stars 増。"
+        "whyTrending": "[mock] 直近で 271 stars 増。"
+      }
+    },
+    {
+      "fullName": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 7461,
+      "forks": 735,
+      "starsToday": 142,
+      "ai": {
+        "shortSummary": "[mock] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 142 stars 増。"
+      }
+    },
+    {
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 112357,
+      "forks": 18509,
+      "starsToday": 1281,
+      "ai": {
+        "shortSummary": "[mock] The best way to control Claude Code, Codex and more from any computer or phone",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 1281 stars 増。"
       }
     }
   ]
