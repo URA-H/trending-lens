@@ -1,112 +1,37 @@
 {
-  "fetchedAt": "2026-12-30T03:13:21.097Z",
+  "fetchedAt": "2026-12-31T03:23:17.545Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
+    {
+      "fullName": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 32958,
+      "forks": 3494,
+      "starsToday": 2574,
+      "ai": {
+        "shortSummary": "[mock] Cursor plugin specification and official plugins",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 2574 stars 増。"
+      }
+    },
     {
       "fullName": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 13325,
-      "forks": 1089,
-      "starsToday": 2086,
+      "stars": 14957,
+      "forks": 1201,
+      "starsToday": 2326,
       "ai": {
         "shortSummary": "[mock] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 2086 stars 増。"
-      }
-    },
-    {
-      "fullName": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 30591,
-      "forks": 5379,
-      "starsToday": 2508,
-      "ai": {
-        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 2508 stars 増。"
-      }
-    },
-    {
-      "fullName": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 23936,
-      "forks": 3087,
-      "starsToday": 1197,
-      "ai": {
-        "shortSummary": "[mock] 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1197 stars 増。"
-      }
-    },
-    {
-      "fullName": "thisnick/agent-wechat",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5284,
-      "forks": 2173,
-      "starsToday": 1877,
-      "ai": {
-        "shortSummary": "[mock] Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 1877 stars 増。"
-      }
-    },
-    {
-      "fullName": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 8012,
-      "forks": 606,
-      "starsToday": 295,
-      "ai": {
-        "shortSummary": "[mock] Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. ",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 295 stars 増。"
-      }
-    },
-    {
-      "fullName": "infiniflow/ragflow",
-      "url": "https://github.com/infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 96760,
-      "forks": 11862,
-      "starsToday": 280,
-      "ai": {
-        "shortSummary": "[mock] RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 280 stars 増。"
-      }
-    },
-    {
-      "fullName": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 130446,
-      "forks": 11707,
-      "starsToday": 1676,
-      "ai": {
-        "shortSummary": "[mock] Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero AP",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1676 stars 増。"
+        "whyTrending": "[mock] 直近で 2326 stars 増。"
       }
     },
     {
@@ -115,13 +40,28 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 361016,
-      "forks": 30553,
-      "starsToday": 1134,
+      "stars": 362569,
+      "forks": 30658,
+      "starsToday": 1689,
       "ai": {
         "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1134 stars 増。"
+        "whyTrending": "[mock] 直近で 1689 stars 増。"
+      }
+    },
+    {
+      "fullName": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 46823,
+      "forks": 5297,
+      "starsToday": 495,
+      "ai": {
+        "shortSummary": "[mock] VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 495 stars 増。"
       }
     },
     {
@@ -130,28 +70,148 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 133142,
-      "forks": 8154,
-      "starsToday": 561,
+      "stars": 134127,
+      "forks": 8208,
+      "starsToday": 1065,
       "ai": {
         "shortSummary": "[mock] The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 561 stars 増。"
+        "whyTrending": "[mock] 直近で 1065 stars 増。"
       }
     },
     {
-      "fullName": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 32262,
+      "forks": 5675,
+      "starsToday": 2052,
+      "ai": {
+        "shortSummary": "[mock] Autonomous Hacking Agent for Red Team",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 2052 stars 増。"
+      }
+    },
+    {
+      "fullName": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 97277,
+      "forks": 11920,
+      "starsToday": 635,
+      "ai": {
+        "shortSummary": "[mock] RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 635 stars 増。"
+      }
+    },
+    {
+      "fullName": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 5784,
+      "forks": 2345,
+      "starsToday": 1024,
+      "ai": {
+        "shortSummary": "[mock] Paused. Updates: thisnick.me/updates",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 1024 stars 増。"
+      }
+    },
+    {
+      "fullName": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 17737,
-      "forks": 1701,
-      "starsToday": 692,
+      "stars": 70033,
+      "forks": 10488,
+      "starsToday": 313,
       "ai": {
-        "shortSummary": "[mock] We're rebuilding and open-sourcing the world’s software from scratch.",
+        "shortSummary": "[mock] Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
         "category": "[mock] Web / Frontend",
-        "whyTrending": "[mock] 直近で 692 stars 増。"
+        "whyTrending": "[mock] 直近で 313 stars 増。"
+      }
+    },
+    {
+      "fullName": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 89865,
+      "forks": 7235,
+      "starsToday": 403,
+      "ai": {
+        "shortSummary": "[mock] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 403 stars 増。"
+      }
+    },
+    {
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 226524,
+      "forks": 11810,
+      "starsToday": 515,
+      "ai": {
+        "shortSummary": "[mock] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 515 stars 増。"
+      }
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "stars": 346200,
+      "forks": 30670,
+      "starsToday": 541,
+      "ai": {
+        "shortSummary": "[mock] An agentic skills framework & software development methodology that works.",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 541 stars 増。"
+      }
+    },
+    {
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 6127,
+      "forks": 469,
+      "starsToday": 1170,
+      "ai": {
+        "shortSummary": "[mock] UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber ",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 1170 stars 増。"
+      }
+    },
+    {
+      "fullName": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 2862,
+      "forks": 434,
+      "starsToday": 520,
+      "ai": {
+        "shortSummary": "[mock] Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GP",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 520 stars 増。"
       }
     },
     {
@@ -160,13 +220,28 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 277592,
-      "forks": 63837,
-      "starsToday": 390,
+      "stars": 278301,
+      "forks": 63960,
+      "starsToday": 776,
       "ai": {
         "shortSummary": "[mock] The agent that grows with you",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 390 stars 増。"
+        "whyTrending": "[mock] 直近で 776 stars 増。"
+      }
+    },
+    {
+      "fullName": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "language": null,
+      "languageColor": null,
+      "stars": 33122,
+      "forks": 6835,
+      "starsToday": 1164,
+      "ai": {
+        "shortSummary": "[mock] LIST OF ALL MY JAILBREAKS",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 1164 stars 増。"
       }
     }
   ]
