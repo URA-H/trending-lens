@@ -1,22 +1,22 @@
 {
-  "fetchedAt": "2027-01-01T03:29:31.347Z",
+  "fetchedAt": "2027-01-02T03:03:07.829Z",
   "range": "daily",
   "language": null,
   "aiEnabled": false,
   "repos": [
     {
-      "fullName": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 16043,
-      "forks": 1303,
-      "starsToday": 1260,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9753,
+      "forks": 656,
+      "starsToday": 1564,
       "ai": {
-        "shortSummary": "[mock] Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 1260 stars 増。"
+        "shortSummary": "[mock] UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber ",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 1564 stars 増。"
       }
     },
     {
@@ -25,58 +25,13 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 363689,
-      "forks": 30754,
-      "starsToday": 1489,
+      "stars": 364967,
+      "forks": 30857,
+      "starsToday": 1051,
       "ai": {
         "shortSummary": "[mock] Skills for Real Engineers. Straight from my .agents directory.",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1489 stars 増。"
-      }
-    },
-    {
-      "fullName": "KeygraphHQ/shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 56044,
-      "forks": 6615,
-      "starsToday": 207,
-      "ai": {
-        "shortSummary": "[mock] Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploit",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 207 stars 増。"
-      }
-    },
-    {
-      "fullName": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 90655,
-      "forks": 7275,
-      "starsToday": 968,
-      "ai": {
-        "shortSummary": "[mock] Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 968 stars 増。"
-      }
-    },
-    {
-      "fullName": "soxoj/maigret",
-      "url": "https://github.com/soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 43019,
-      "forks": 3579,
-      "starsToday": 152,
-      "ai": {
-        "shortSummary": "[mock] 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 152 stars 増。"
+        "whyTrending": "[mock] 直近で 1051 stars 増。"
       }
     },
     {
@@ -85,73 +40,43 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 227449,
-      "forks": 11860,
-      "starsToday": 1189,
+      "stars": 228436,
+      "forks": 11928,
+      "starsToday": 909,
       "ai": {
         "shortSummary": "[mock] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
         "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 1189 stars 増。"
+        "whyTrending": "[mock] 直近で 909 stars 増。"
       }
     },
     {
-      "fullName": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 9678,
-      "forks": 692,
-      "starsToday": 318,
-      "ai": {
-        "shortSummary": "[mock] Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on",
-        "category": "[mock] General",
-        "whyTrending": "[mock] 直近で 318 stars 増。"
-      }
-    },
-    {
-      "fullName": "hatchet-dev/hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "fullName": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8802,
-      "forks": 601,
-      "starsToday": 35,
+      "stars": 6981,
+      "forks": 632,
+      "starsToday": 124,
       "ai": {
-        "shortSummary": "[mock] 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "shortSummary": "[mock] SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser ",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 35 stars 増。"
+        "whyTrending": "[mock] 直近で 124 stars 増。"
       }
     },
     {
-      "fullName": "bytedance/deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 88349,
-      "forks": 12656,
-      "starsToday": 376,
-      "ai": {
-        "shortSummary": "[mock] An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, suba",
-        "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 376 stars 増。"
-      }
-    },
-    {
-      "fullName": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 7916,
-      "forks": 560,
-      "starsToday": 1774,
+      "stars": 42512,
+      "forks": 2815,
+      "starsToday": 45,
       "ai": {
-        "shortSummary": "[mock] UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber ",
+        "shortSummary": "[mock] Hundreds of models & providers. One command to find what runs on your hardware.",
         "category": "[mock] Infra / Tooling",
-        "whyTrending": "[mock] 直近で 1774 stars 増。"
+        "whyTrending": "[mock] 直近で 45 stars 増。"
       }
     },
     {
@@ -160,13 +85,148 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 28091,
-      "forks": 2214,
-      "starsToday": 213,
+      "stars": 28404,
+      "forks": 2229,
+      "starsToday": 362,
       "ai": {
         "shortSummary": "[mock] See, listen, and speak while thinking and acting.",
         "category": "[mock] AI / Data",
-        "whyTrending": "[mock] 直近で 213 stars 増。"
+        "whyTrending": "[mock] 直近で 362 stars 増。"
+      }
+    },
+    {
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 56511,
+      "forks": 6656,
+      "starsToday": 444,
+      "ai": {
+        "shortSummary": "[mock] Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploit",
+        "category": "[mock] General",
+        "whyTrending": "[mock] 直近で 444 stars 増。"
+      }
+    },
+    {
+      "fullName": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 43830,
+      "forks": 3631,
+      "starsToday": 684,
+      "ai": {
+        "shortSummary": "[mock] 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 684 stars 増。"
+      }
+    },
+    {
+      "fullName": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12685,
+      "forks": 982,
+      "starsToday": 144,
+      "ai": {
+        "shortSummary": "[mock] Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 144 stars 増。"
+      }
+    },
+    {
+      "fullName": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 73655,
+      "forks": 3563,
+      "starsToday": 161,
+      "ai": {
+        "shortSummary": "[mock] Truly independent web browser",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 161 stars 増。"
+      }
+    },
+    {
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 86634,
+      "forks": 8134,
+      "starsToday": 200,
+      "ai": {
+        "shortSummary": "[mock] Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 200 stars 増。"
+      }
+    },
+    {
+      "fullName": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 14799,
+      "forks": 1814,
+      "starsToday": 195,
+      "ai": {
+        "shortSummary": "[mock] Build voice agents with open-source models",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 195 stars 増。"
+      }
+    },
+    {
+      "fullName": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9175,
+      "forks": 621,
+      "starsToday": 309,
+      "ai": {
+        "shortSummary": "[mock] 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "category": "[mock] Infra / Tooling",
+        "whyTrending": "[mock] 直近で 309 stars 増。"
+      }
+    },
+    {
+      "fullName": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 5949,
+      "forks": 526,
+      "starsToday": 177,
+      "ai": {
+        "shortSummary": "[mock] Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semanti",
+        "category": "[mock] AI / Data",
+        "whyTrending": "[mock] 直近で 177 stars 増。"
+      }
+    },
+    {
+      "fullName": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 56786,
+      "forks": 2963,
+      "starsToday": 397,
+      "ai": {
+        "shortSummary": "[mock] The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and",
+        "category": "[mock] Web / Frontend",
+        "whyTrending": "[mock] 直近で 397 stars 増。"
       }
     }
   ]
